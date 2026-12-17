@@ -1,0 +1,2153 @@
+{
+ "results": [
+  {
+   "label": "Case A 910 ppm, ISO + conditional 17Cr (BASE)",
+   "h2s": 910,
+   "basis": "partial",
+   "ffp": false,
+   "lim17": 30,
+   "params": {
+    "centroid": true,
+    "z_ft": 9625.0,
+    "q_mmscfd": 80,
+    "tubing": "7in 29ppf",
+    "wells": 44,
+    "fwhp_psia": 1265.0,
+    "P_sibhp_psia": 5249.185992368286,
+    "T_res_F": 280.0528541226216,
+    "drawdown_psi": 2820.8128094124395
+   },
+   "summary": {
+    "case": "Case A 910 ppm, ISO + conditional 17Cr (BASE)",
+    "h2s_ppm": 910,
+    "tubing": "7in 29ppf",
+    "q_mmscfd": 80,
+    "SIBHP_psia": 5249.185992368286,
+    "BHT_F": 280.0528541226216,
+    "datum_TVD_ft": 9625.0,
+    "WHSIP_psia": 3118.261774328804,
+    "FBHP_psia": 2428.3731829558465,
+    "FWHP_psia": 1265.4905655332334,
+    "FWHT_F": 189.79818395160586,
+    "v_top_ms": 16.34985389824167,
+    "rho_top_flow": 125.9573427035918,
+    "rho_bh": 429.61664281145374,
+    "rho_wh_si": 591.6517411400488,
+    "pH2S_BH_psi": 4.796376432664739,
+    "pH2S_WH_psi": 2.849271736039614,
+    "fH2S_BH_psi": 2.7506334639963574,
+    "fH2S_WH_psi": 0.713067123706981,
+    "phiH2S_BH": 0.5734815652215559,
+    "phiH2S_WH": 0.2502629407674955,
+    "pCO2_BH_psi": 3742.2277661450157,
+    "fCO2_BH_psi": 2381.9275554348296,
+    "pH_cond_BH_shutin": 3.323214503576053,
+    "pH_cond_WH_shutin": 3.1450789287884398,
+    "pH_cond_BH_flow": 3.405278002008745,
+    "pH_cond_WH_flow": 3.318250566470022,
+    "CR_CS_dWM91_BH": 8.251608267832381,
+    "CR_CS_dWM95_BH": 9.739008977730293,
+    "CR_CS_NORSOK_BH": 133.4669903507633,
+    "NORSOK_flags": "pCO2;pH",
+    "F17": 3.509382447855057e-05,
+    "CR_17Cr_BH": 0.04661897101536074,
+    "CR_17Cr_WH": 0.005499966151726948,
+    "CR_22Cr_BH": 0.017482114130760274,
+    "frac_below_30kPa_partial": 0.7333333333333333,
+    "frac_below_30kPa_fug": 1.0,
+    "W_res_lb_mmscf": 780.7071257997068,
+    "cond_water_bpd": 78.43523297068822,
+    "cond_onset_flowing_ft": 4125.0
+   },
+   "single_point": "Ni 4c (Alloy 028/825, SM2535)",
+   "cost_sp": 2887836.6639280138,
+   "zoned": {
+    "cost_usd": 1606716.7055252783,
+    "zones": [
+     {
+      "grade": "Ni 4c (Alloy 028/825, SM2535)",
+      "z_bot_ft": 9625.0,
+      "z_top_ft": 7036.764705882353,
+      "length_ft": 2588.2352941176473
+     },
+     {
+      "grade": "17Cr-110",
+      "z_bot_ft": 7036.764705882353,
+      "z_top_ft": 0.0,
+      "length_ft": 7036.764705882353
+     }
+    ],
+    "n_xo": 1
+   },
+   "full_22Cr-125_ok": false,
+   "cost_full_22Cr-125": 1542331.484559736,
+   "full_25Cr-125_ok": false,
+   "cost_full_25Cr-125": 1712766.1498971097,
+   "saving_pct": 44.36261837122621,
+   "saving_usd_well": 1281119.9584027354,
+   "lead_mo": 24,
+   "tonnes": {
+    "Ni 4c (Alloy 028/825, SM2535)": 34.04610965411765,
+    "17Cr-110": 92.56286062213236
+   },
+   "vme": [
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "depth_ft": 7037,
+     "case": "shut-in",
+     "VME_ksi": 12.81689722526509,
+     "Yd_ksi": 120.24536672393491,
+     "SF": 9.38178442181024,
+     "ok": true
+    },
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "depth_ft": 7037,
+     "case": "tubing-leak (collapse)",
+     "VME_ksi": 23.75976521704961,
+     "Yd_ksi": 120.24536672393491,
+     "SF": 5.060881941613163,
+     "ok": true
+    },
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "depth_ft": 7037,
+     "case": "flowing, anchored packer",
+     "VME_ksi": 9.450208059375967,
+     "Yd_ksi": 119.08266935943236,
+     "SF": 12.60106323704537,
+     "ok": true
+    },
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "depth_ft": 9625,
+     "case": "shut-in",
+     "VME_ksi": 6.189256152508729,
+     "Yd_ksi": 118.45515882337588,
+     "SF": 19.13883605792624,
+     "ok": true
+    },
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "depth_ft": 9625,
+     "case": "tubing-leak (collapse)",
+     "VME_ksi": 24.628435790816937,
+     "Yd_ksi": 118.45515882337588,
+     "SF": 4.809690709937152,
+     "ok": true
+    },
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "depth_ft": 9625,
+     "case": "flowing, anchored packer",
+     "VME_ksi": 16.452520832450173,
+     "Yd_ksi": 118.45515882337588,
+     "SF": 7.199818193801678,
+     "ok": true
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 0,
+     "case": "shut-in",
+     "VME_ksi": 29.850633593458067,
+     "Yd_ksi": 109.52469135802471,
+     "SF": 3.669091009915034,
+     "ok": true
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 0,
+     "case": "tubing-leak (collapse)",
+     "VME_ksi": 31.111562124554226,
+     "Yd_ksi": 109.52469135802471,
+     "SF": 3.5203854733987905,
+     "ok": true
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 0,
+     "case": "flowing, anchored packer",
+     "VME_ksi": 13.943687669226765,
+     "Yd_ksi": 105.86487647077882,
+     "SF": 7.592315532455515,
+     "ok": true
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 7037,
+     "case": "shut-in",
+     "VME_ksi": 12.81689722526509,
+     "Yd_ksi": 104.76990339632839,
+     "SF": 8.174357768103384,
+     "ok": true
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 7037,
+     "case": "tubing-leak (collapse)",
+     "VME_ksi": 23.75976521704961,
+     "Yd_ksi": 104.76990339632839,
+     "SF": 4.409551291405323,
+     "ok": true
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 7037,
+     "case": "flowing, anchored packer",
+     "VME_ksi": 9.450208059375967,
+     "Yd_ksi": 103.49093629537559,
+     "SF": 10.951180719528994,
+     "ok": true
+    }
+   ],
+   "collapse": [
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "depth_ft": 9625,
+     "load_psi": 5190,
+     "rating_psi": 8872,
+     "regime": "plastic",
+     "SF": 1.7094285820535393
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 7037,
+     "load_psi": 4305,
+     "rating_psi": 8244,
+     "regime": "plastic",
+     "SF": 1.9149873311852539
+    }
+   ],
+   "id": "F1"
+  },
+  {
+   "label": "Case A, fugacity basis",
+   "h2s": 910,
+   "basis": "fugacity",
+   "ffp": false,
+   "lim17": 30,
+   "params": {
+    "centroid": true,
+    "z_ft": 9625.0,
+    "q_mmscfd": 80,
+    "tubing": "7in 29ppf",
+    "wells": 44,
+    "fwhp_psia": 1265.0,
+    "P_sibhp_psia": 5249.185992368286,
+    "T_res_F": 280.0528541226216,
+    "drawdown_psi": 2820.8128094124395
+   },
+   "summary": {
+    "case": "Case A, fugacity basis",
+    "h2s_ppm": 910,
+    "tubing": "7in 29ppf",
+    "q_mmscfd": 80,
+    "SIBHP_psia": 5249.185992368286,
+    "BHT_F": 280.0528541226216,
+    "datum_TVD_ft": 9625.0,
+    "WHSIP_psia": 3118.261774328804,
+    "FBHP_psia": 2428.3731829558465,
+    "FWHP_psia": 1265.4905655332334,
+    "FWHT_F": 189.79818395160586,
+    "v_top_ms": 16.34985389824167,
+    "rho_top_flow": 125.9573427035918,
+    "rho_bh": 429.61664281145374,
+    "rho_wh_si": 591.6517411400488,
+    "pH2S_BH_psi": 4.796376432664739,
+    "pH2S_WH_psi": 2.849271736039614,
+    "fH2S_BH_psi": 2.7506334639963574,
+    "fH2S_WH_psi": 0.713067123706981,
+    "phiH2S_BH": 0.5734815652215559,
+    "phiH2S_WH": 0.2502629407674955,
+    "pCO2_BH_psi": 3742.2277661450157,
+    "fCO2_BH_psi": 2381.9275554348296,
+    "pH_cond_BH_shutin": 3.323214503576053,
+    "pH_cond_WH_shutin": 3.1450789287884398,
+    "pH_cond_BH_flow": 3.405278002008745,
+    "pH_cond_WH_flow": 3.318250566470022,
+    "CR_CS_dWM91_BH": 8.251608267832381,
+    "CR_CS_dWM95_BH": 9.739008977730293,
+    "CR_CS_NORSOK_BH": 133.4669903507633,
+    "NORSOK_flags": "pCO2;pH",
+    "F17": 3.509382447855057e-05,
+    "CR_17Cr_BH": 0.04661897101536074,
+    "CR_17Cr_WH": 0.005499966151726948,
+    "CR_22Cr_BH": 0.017482114130760274,
+    "frac_below_30kPa_partial": 0.7333333333333333,
+    "frac_below_30kPa_fug": 1.0,
+    "W_res_lb_mmscf": 780.7071257997068,
+    "cond_water_bpd": 78.43523297068822,
+    "cond_onset_flowing_ft": 4125.0
+   },
+   "single_point": "25Cr-125",
+   "cost_sp": 1712766.1498971097,
+   "zoned": {
+    "cost_usd": 1032913.9622047308,
+    "zones": [
+     {
+      "grade": "17Cr-110",
+      "z_bot_ft": 9625.0,
+      "z_top_ft": 0.0,
+      "length_ft": 9625.0
+     }
+    ],
+    "n_xo": 0
+   },
+   "full_22Cr-125_ok": false,
+   "cost_full_22Cr-125": 1542331.484559736,
+   "full_25Cr-125_ok": true,
+   "cost_full_25Cr-125": 1712766.1498971097,
+   "saving_pct": 39.693228858663474,
+   "saving_usd_well": 679852.1876923789,
+   "lead_mo": 14,
+   "tonnes": {
+    "17Cr-110": 126.60897027625
+   },
+   "vme": [
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 0,
+     "case": "shut-in",
+     "VME_ksi": 29.850633593458067,
+     "Yd_ksi": 109.52469135802471,
+     "SF": 3.669091009915034,
+     "ok": true
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 0,
+     "case": "tubing-leak (collapse)",
+     "VME_ksi": 31.111562124554226,
+     "Yd_ksi": 109.52469135802471,
+     "SF": 3.5203854733987905,
+     "ok": true
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 0,
+     "case": "flowing, anchored packer",
+     "VME_ksi": 13.943687669226765,
+     "Yd_ksi": 105.86487647077882,
+     "SF": 7.592315532455515,
+     "ok": true
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 9625,
+     "case": "shut-in",
+     "VME_ksi": 6.189256152508729,
+     "Yd_ksi": 102.80067470571346,
+     "SF": 16.60953629525329,
+     "ok": true
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 9625,
+     "case": "tubing-leak (collapse)",
+     "VME_ksi": 24.628435790816937,
+     "Yd_ksi": 102.80067470571346,
+     "SF": 4.174064304321112,
+     "ok": true
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 9625,
+     "case": "flowing, anchored packer",
+     "VME_ksi": 16.452520832450173,
+     "Yd_ksi": 102.80067470571346,
+     "SF": 6.248323630926775,
+     "ok": true
+    }
+   ],
+   "collapse": [
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 9625,
+     "load_psi": 5190,
+     "rating_psi": 8213,
+     "regime": "plastic",
+     "SF": 1.582435885574421
+    }
+   ],
+   "id": "F2"
+  },
+  {
+   "label": "Case A, duplex fit-for-purpose to 40 kPa",
+   "h2s": 910,
+   "basis": "partial",
+   "ffp": true,
+   "lim17": 30,
+   "params": {
+    "centroid": true,
+    "z_ft": 9625.0,
+    "q_mmscfd": 80,
+    "tubing": "7in 29ppf",
+    "wells": 44,
+    "fwhp_psia": 1265.0,
+    "P_sibhp_psia": 5249.185992368286,
+    "T_res_F": 280.0528541226216,
+    "drawdown_psi": 2820.8128094124395
+   },
+   "summary": {
+    "case": "Case A, duplex fit-for-purpose to 40 kPa",
+    "h2s_ppm": 910,
+    "tubing": "7in 29ppf",
+    "q_mmscfd": 80,
+    "SIBHP_psia": 5249.185992368286,
+    "BHT_F": 280.0528541226216,
+    "datum_TVD_ft": 9625.0,
+    "WHSIP_psia": 3118.261774328804,
+    "FBHP_psia": 2428.3731829558465,
+    "FWHP_psia": 1265.4905655332334,
+    "FWHT_F": 189.79818395160586,
+    "v_top_ms": 16.34985389824167,
+    "rho_top_flow": 125.9573427035918,
+    "rho_bh": 429.61664281145374,
+    "rho_wh_si": 591.6517411400488,
+    "pH2S_BH_psi": 4.796376432664739,
+    "pH2S_WH_psi": 2.849271736039614,
+    "fH2S_BH_psi": 2.7506334639963574,
+    "fH2S_WH_psi": 0.713067123706981,
+    "phiH2S_BH": 0.5734815652215559,
+    "phiH2S_WH": 0.2502629407674955,
+    "pCO2_BH_psi": 3742.2277661450157,
+    "fCO2_BH_psi": 2381.9275554348296,
+    "pH_cond_BH_shutin": 3.323214503576053,
+    "pH_cond_WH_shutin": 3.1450789287884398,
+    "pH_cond_BH_flow": 3.405278002008745,
+    "pH_cond_WH_flow": 3.318250566470022,
+    "CR_CS_dWM91_BH": 8.251608267832381,
+    "CR_CS_dWM95_BH": 9.739008977730293,
+    "CR_CS_NORSOK_BH": 133.4669903507633,
+    "NORSOK_flags": "pCO2;pH",
+    "F17": 3.509382447855057e-05,
+    "CR_17Cr_BH": 0.04661897101536074,
+    "CR_17Cr_WH": 0.005499966151726948,
+    "CR_22Cr_BH": 0.017482114130760274,
+    "frac_below_30kPa_partial": 0.7333333333333333,
+    "frac_below_30kPa_fug": 1.0,
+    "W_res_lb_mmscf": 780.7071257997068,
+    "cond_water_bpd": 78.43523297068822,
+    "cond_onset_flowing_ft": 4125.0
+   },
+   "single_point": "22Cr-125",
+   "cost_sp": 1542331.484559736,
+   "zoned": {
+    "cost_usd": 1244900.1867035555,
+    "zones": [
+     {
+      "grade": "22Cr-125",
+      "z_bot_ft": 9625.0,
+      "z_top_ft": 7036.764705882353,
+      "length_ft": 2588.2352941176473
+     },
+     {
+      "grade": "17Cr-110",
+      "z_bot_ft": 7036.764705882353,
+      "z_top_ft": 0.0,
+      "length_ft": 7036.764705882353
+     }
+    ],
+    "n_xo": 1
+   },
+   "full_22Cr-125_ok": true,
+   "cost_full_22Cr-125": 1542331.484559736,
+   "full_25Cr-125_ok": true,
+   "cost_full_25Cr-125": 1712766.1498971097,
+   "saving_pct": 19.284524814137683,
+   "saving_usd_well": 297431.29785618046,
+   "lead_mo": 24,
+   "tonnes": {
+    "22Cr-125": 34.04610965411765,
+    "17Cr-110": 92.56286062213236
+   },
+   "vme": [
+    {
+     "grade": "22Cr-125",
+     "depth_ft": 7037,
+     "case": "shut-in",
+     "VME_ksi": 12.81689722526509,
+     "Yd_ksi": 116.08506260737792,
+     "SF": 9.05718915952195,
+     "ok": true
+    },
+    {
+     "grade": "22Cr-125",
+     "depth_ft": 7037,
+     "case": "tubing-leak (collapse)",
+     "VME_ksi": 23.75976521704961,
+     "Yd_ksi": 116.08506260737792,
+     "SF": 4.885783236783722,
+     "ok": true
+    },
+    {
+     "grade": "22Cr-125",
+     "depth_ft": 7037,
+     "case": "flowing, anchored packer",
+     "VME_ksi": 9.450208059375967,
+     "Yd_ksi": 113.90500504893566,
+     "SF": 12.053174314604163,
+     "ok": true
+    },
+    {
+     "grade": "22Cr-125",
+     "depth_ft": 9625,
+     "case": "shut-in",
+     "VME_ksi": 6.189256152508729,
+     "Yd_ksi": 112.72842279382976,
+     "SF": 18.213565574941807,
+     "ok": true
+    },
+    {
+     "grade": "22Cr-125",
+     "depth_ft": 9625,
+     "case": "tubing-leak (collapse)",
+     "VME_ksi": 24.628435790816937,
+     "Yd_ksi": 112.72842279382976,
+     "SF": 4.577165344616087,
+     "ok": true
+    },
+    {
+     "grade": "22Cr-125",
+     "depth_ft": 9625,
+     "case": "flowing, anchored packer",
+     "VME_ksi": 16.452520832450173,
+     "Yd_ksi": 112.72842279382976,
+     "SF": 6.851741683954569,
+     "ok": true
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 0,
+     "case": "shut-in",
+     "VME_ksi": 29.850633593458067,
+     "Yd_ksi": 109.52469135802471,
+     "SF": 3.669091009915034,
+     "ok": true
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 0,
+     "case": "tubing-leak (collapse)",
+     "VME_ksi": 31.111562124554226,
+     "Yd_ksi": 109.52469135802471,
+     "SF": 3.5203854733987905,
+     "ok": true
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 0,
+     "case": "flowing, anchored packer",
+     "VME_ksi": 13.943687669226765,
+     "Yd_ksi": 105.86487647077882,
+     "SF": 7.592315532455515,
+     "ok": true
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 7037,
+     "case": "shut-in",
+     "VME_ksi": 12.81689722526509,
+     "Yd_ksi": 104.76990339632839,
+     "SF": 8.174357768103384,
+     "ok": true
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 7037,
+     "case": "tubing-leak (collapse)",
+     "VME_ksi": 23.75976521704961,
+     "Yd_ksi": 104.76990339632839,
+     "SF": 4.409551291405323,
+     "ok": true
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 7037,
+     "case": "flowing, anchored packer",
+     "VME_ksi": 9.450208059375967,
+     "Yd_ksi": 103.49093629537559,
+     "SF": 10.951180719528994,
+     "ok": true
+    }
+   ],
+   "collapse": [
+    {
+     "grade": "22Cr-125",
+     "depth_ft": 9625,
+     "load_psi": 5190,
+     "rating_psi": 8645,
+     "regime": "plastic",
+     "SF": 1.6658371920099244
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 7037,
+     "load_psi": 4305,
+     "rating_psi": 8244,
+     "regime": "plastic",
+     "SF": 1.9149873311852539
+    }
+   ],
+   "id": "F3"
+  },
+  {
+   "label": "Case B 5,500 ppm, ISO",
+   "h2s": 5500,
+   "basis": "partial",
+   "ffp": false,
+   "lim17": 30,
+   "params": {
+    "centroid": true,
+    "z_ft": 9625.0,
+    "q_mmscfd": 80,
+    "tubing": "7in 29ppf",
+    "wells": 44,
+    "fwhp_psia": 1265.0,
+    "P_sibhp_psia": 5249.041148700369,
+    "T_res_F": 280.0528541226216,
+    "drawdown_psi": 2820.7688211975114
+   },
+   "summary": {
+    "case": "Case B 5,500 ppm, ISO",
+    "h2s_ppm": 5500,
+    "tubing": "7in 29ppf",
+    "q_mmscfd": 80,
+    "SIBHP_psia": 5249.041148700369,
+    "BHT_F": 280.0528541226216,
+    "datum_TVD_ft": 9625.0,
+    "WHSIP_psia": 3116.9966070245314,
+    "FBHP_psia": 2428.272327502858,
+    "FWHP_psia": 1265.4904027455111,
+    "FWHT_F": 189.70118850573706,
+    "v_top_ms": 16.333235682966105,
+    "rho_top_flow": 126.0537931851569,
+    "rho_bh": 429.7702627611796,
+    "rho_wh_si": 592.0339149083143,
+    "pH2S_BH_psi": 28.855298668517776,
+    "pH2S_WH_psi": 17.13491388169408,
+    "fH2S_BH_psi": 16.48831965392886,
+    "fH2S_WH_psi": 4.265452000458411,
+    "phiH2S_BH": 0.5714139314010372,
+    "phiH2S_WH": 0.24893337835887028,
+    "pCO2_BH_psi": 3724.9567372086585,
+    "fCO2_BH_psi": 2370.4882894027137,
+    "pH_cond_BH_shutin": 3.319791864776284,
+    "pH_cond_WH_shutin": 3.145302578406216,
+    "pH_cond_BH_flow": 3.4016718264442836,
+    "pH_cond_WH_flow": 3.316068721720357,
+    "CR_CS_dWM91_BH": 8.248850650653647,
+    "CR_CS_dWM95_BH": 9.726895111734482,
+    "CR_CS_NORSOK_BH": 133.05206521241814,
+    "NORSOK_flags": "pCO2;pH",
+    "F17": 3.509382447855057e-05,
+    "CR_17Cr_BH": 0.04646884642419843,
+    "CR_17Cr_WH": 0.005473112701601088,
+    "CR_22Cr_BH": 0.017425817409074406,
+    "frac_below_30kPa_partial": 0.0,
+    "frac_below_30kPa_fug": 0.0,
+    "W_res_lb_mmscf": 780.7194227069672,
+    "cond_water_bpd": 78.63664105058902,
+    "cond_onset_flowing_ft": 4125.0
+   },
+   "single_point": "Ni 4c (Alloy 028/825, SM2535)",
+   "cost_sp": 2887836.6639280138,
+   "zoned": {
+    "cost_usd": 2887836.663928007,
+    "zones": [
+     {
+      "grade": "Ni 4c (Alloy 028/825, SM2535)",
+      "z_bot_ft": 9625.0,
+      "z_top_ft": 0.0,
+      "length_ft": 9625.0
+     }
+    ],
+    "n_xo": 0
+   },
+   "full_22Cr-125_ok": false,
+   "cost_full_22Cr-125": 1542331.484559736,
+   "full_25Cr-125_ok": false,
+   "cost_full_25Cr-125": 1712766.1498971097,
+   "saving_pct": 2.4424906541753444e-13,
+   "saving_usd_well": 6.984919309616089e-09,
+   "lead_mo": 24,
+   "tonnes": {
+    "Ni 4c (Alloy 028/825, SM2535)": 126.60897027625
+   },
+   "vme": [
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "depth_ft": 0,
+     "case": "shut-in",
+     "VME_ksi": 29.84495735179155,
+     "Yd_ksi": 124.56790123456791,
+     "SF": 4.173834117645012,
+     "ok": true
+    },
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "depth_ft": 0,
+     "case": "tubing-leak (collapse)",
+     "VME_ksi": 31.110296957249954,
+     "Yd_ksi": 124.56790123456791,
+     "SF": 4.00407303748152,
+     "ok": true
+    },
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "depth_ft": 0,
+     "case": "flowing, anchored packer",
+     "VME_ksi": 13.950249167085786,
+     "Yd_ksi": 121.24379047821802,
+     "SF": 8.691155908833554,
+     "ok": true
+    },
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "depth_ft": 9625,
+     "case": "shut-in",
+     "VME_ksi": 6.188317823524202,
+     "Yd_ksi": 118.45515882337588,
+     "SF": 19.141738062172855,
+     "ok": true
+    },
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "depth_ft": 9625,
+     "case": "tubing-leak (collapse)",
+     "VME_ksi": 24.61831142852388,
+     "Yd_ksi": 118.45515882337588,
+     "SF": 4.811668711206912,
+     "ok": true
+    },
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "depth_ft": 9625,
+     "case": "flowing, anchored packer",
+     "VME_ksi": 16.452189484787155,
+     "Yd_ksi": 118.45515882337588,
+     "SF": 7.199963198388143,
+     "ok": true
+    }
+   ],
+   "collapse": [
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "depth_ft": 9625,
+     "load_psi": 5189,
+     "rating_psi": 8872,
+     "regime": "plastic",
+     "SF": 1.7098121665209347
+    }
+   ],
+   "id": "F4"
+  },
+  {
+   "label": "Case A, deeper target: tubing to centroid 12,300 ft",
+   "h2s": 910,
+   "basis": "partial",
+   "ffp": false,
+   "lim17": 30,
+   "params": {
+    "centroid": true,
+    "z_ft": 12300.0,
+    "q_mmscfd": 80,
+    "tubing": "7in 29ppf",
+    "wells": 44,
+    "fwhp_psia": 1265.0,
+    "P_sibhp_psia": 5732.0,
+    "T_res_F": 339.99999999999994,
+    "drawdown_psi": 2986.2123167557766
+   },
+   "summary": {
+    "case": "Case A, deeper target: tubing to centroid 12,300 ft",
+    "h2s_ppm": 910,
+    "tubing": "7in 29ppf",
+    "q_mmscfd": 80,
+    "SIBHP_psia": 5732.0,
+    "BHT_F": 339.99999999999994,
+    "datum_TVD_ft": 12300.0,
+    "WHSIP_psia": 3118.233369664234,
+    "FBHP_psia": 2745.7876832442234,
+    "FWHP_psia": 1265.7390829806004,
+    "FWHT_F": 229.6981075150553,
+    "v_top_ms": 18.14472783340206,
+    "rho_top_flow": 113.4976600102773,
+    "rho_bh": 404.2553042815122,
+    "rho_wh_si": 591.6494939994619,
+    "pH2S_BH_psi": 5.237541544918718,
+    "pH2S_WH_psi": 2.849245781641366,
+    "fH2S_BH_psi": 3.4565431792347994,
+    "fH2S_WH_psi": 0.7130644987853415,
+    "phiH2S_BH": 0.6599552766484913,
+    "phiH2S_WH": 0.2502642991980025,
+    "pCO2_BH_psi": 4086.4335130684503,
+    "fCO2_BH_psi": 2925.6613530337886,
+    "pH_cond_BH_shutin": 3.4215055506112626,
+    "pH_cond_WH_shutin": 3.1450791043499877,
+    "pH_cond_BH_flow": 3.5109791632367267,
+    "pH_cond_WH_flow": 3.3972875600867805,
+    "CR_CS_dWM91_BH": 6.251895387600022,
+    "CR_CS_dWM95_BH": 4.537768139362708,
+    "CR_CS_NORSOK_BH": 116.46829320952794,
+    "NORSOK_flags": "T;pCO2;pH",
+    "F17": 3.509382447855057e-05,
+    "CR_17Cr_BH": 0.10972883641011634,
+    "CR_17Cr_WH": 0.010683087674032565,
+    "CR_22Cr_BH": 0.04114831365379362,
+    "frac_below_30kPa_partial": 0.575,
+    "frac_below_30kPa_fug": 1.0,
+    "W_res_lb_mmscf": 1665.854394146556,
+    "cond_water_bpd": 165.47195423955577,
+    "cond_onset_flowing_ft": 5064.705882352941
+   },
+   "single_point": "Ni 4c (Alloy 028/825, SM2535)",
+   "cost_sp": 3690430.2302664486,
+   "zoned": {
+    "cost_usd": 2410889.274054418,
+    "zones": [
+     {
+      "grade": "Ni 4c (Alloy 028/825, SM2535)",
+      "z_bot_ft": 12300.0,
+      "z_top_ft": 7028.571428571429,
+      "length_ft": 5271.428571428571
+     },
+     {
+      "grade": "17Cr-110",
+      "z_bot_ft": 7028.571428571429,
+      "z_top_ft": 0.0,
+      "length_ft": 7028.571428571429
+     }
+    ],
+    "n_xo": 1
+   },
+   "full_22Cr-125_ok": false,
+   "cost_full_22Cr-125": 1970979.4555932211,
+   "full_25Cr-125_ok": false,
+   "cost_full_25Cr-125": 2188781.677271112,
+   "saving_pct": 34.67186415605662,
+   "saving_usd_well": 1279540.9562120307,
+   "lead_mo": 24,
+   "tonnes": {
+    "Ni 4c (Alloy 028/825, SM2535)": 69.341313591,
+    "17Cr-110": 92.45508478800001
+   },
+   "vme": [
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "depth_ft": 7029,
+     "case": "shut-in",
+     "VME_ksi": 17.695068034442123,
+     "Yd_ksi": 120.25103377816556,
+     "SF": 6.795737294940373,
+     "ok": true
+    },
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "depth_ft": 7029,
+     "case": "tubing-leak (collapse)",
+     "VME_ksi": 30.55890500768738,
+     "Yd_ksi": 120.25103377816556,
+     "SF": 3.935057023408244,
+     "ok": true
+    },
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "depth_ft": 7029,
+     "case": "flowing, anchored packer",
+     "VME_ksi": 10.442696547181974,
+     "Yd_ksi": 117.83223901404308,
+     "SF": 11.283698466354538,
+     "ok": true
+    },
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "depth_ft": 12300,
+     "case": "shut-in",
+     "VME_ksi": 5.818705942764354,
+     "Yd_ksi": 116.60493827160495,
+     "SF": 20.039668513684713,
+     "ok": true
+    },
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "depth_ft": 12300,
+     "case": "tubing-leak (collapse)",
+     "VME_ksi": 31.830330014250404,
+     "Yd_ksi": 116.60493827160495,
+     "SF": 3.6633279711332256,
+     "ok": true
+    },
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "depth_ft": 12300,
+     "case": "flowing, anchored packer",
+     "VME_ksi": 23.779862810072228,
+     "Yd_ksi": 116.60493827160495,
+     "SF": 4.9035160212200894,
+     "ok": true
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 0,
+     "case": "shut-in",
+     "VME_ksi": 34.85229150758678,
+     "Yd_ksi": 109.52469135802471,
+     "SF": 3.1425391737637387,
+     "ok": true
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 0,
+     "case": "tubing-leak (collapse)",
+     "VME_ksi": 38.891489921121135,
+     "Yd_ksi": 109.52469135802471,
+     "SF": 2.816160851131193,
+     "ok": true
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 0,
+     "case": "flowing, anchored packer",
+     "VME_ksi": 16.35842250537538,
+     "Yd_ksi": 104.51024943621726,
+     "SF": 6.388773086272542,
+     "ok": true
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 7029,
+     "case": "shut-in",
+     "VME_ksi": 17.695068034442123,
+     "Yd_ksi": 104.77613715598213,
+     "SF": 5.921205668836268,
+     "ok": true
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 7029,
+     "case": "tubing-leak (collapse)",
+     "VME_ksi": 30.55890500768738,
+     "Yd_ksi": 104.77613715598213,
+     "SF": 3.4286613715257372,
+     "ok": true
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 7029,
+     "case": "flowing, anchored packer",
+     "VME_ksi": 10.442696547181974,
+     "Yd_ksi": 102.1154629154474,
+     "SF": 9.778648881931158,
+     "ok": true
+    }
+   ],
+   "collapse": [
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "depth_ft": 12300,
+     "load_psi": 6123,
+     "rating_psi": 8801,
+     "regime": "plastic",
+     "SF": 1.4372711878539715
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 7029,
+     "load_psi": 4310,
+     "rating_psi": 8181,
+     "regime": "plastic",
+     "SF": 1.8979443131256142
+    }
+   ],
+   "id": "F5"
+  },
+  {
+   "label": "First-pass screening: injector condition of Zulfikar et al. (2026), duplex FFP",
+   "h2s": 910,
+   "basis": "partial",
+   "ffp": true,
+   "lim17": 30,
+   "params": {
+    "centroid": false,
+    "z_ft": 11106.0,
+    "q_mmscfd": 80,
+    "tubing": "7in 29ppf",
+    "wells": 44,
+    "fwhp_psia": 1265.0,
+    "P_sibhp_psia": 6325.0,
+    "T_res_F": 370.0,
+    "drawdown_psi": 3741.5753725216496
+   },
+   "summary": {
+    "case": "First-pass screening: injector condition of Zulfikar et al. (2026), duplex FFP",
+    "h2s_ppm": 910,
+    "tubing": "7in 29ppf",
+    "q_mmscfd": 80,
+    "SIBHP_psia": 6325.0,
+    "BHT_F": 370.0,
+    "datum_TVD_ft": 11106.0,
+    "WHSIP_psia": 3845.0217126185044,
+    "FBHP_psia": 2583.4246274783504,
+    "FWHP_psia": 1265.6584071814164,
+    "FWHT_F": 269.90642846756884,
+    "v_top_ms": 19.836914899950674,
+    "rho_top_flow": 103.81574761000782,
+    "rho_bh": 411.2259485720268,
+    "rho_wh_si": 638.7918582912215,
+    "pH2S_BH_psi": 5.779387695675313,
+    "pH2S_WH_psi": 3.513339316286451,
+    "fH2S_BH_psi": 4.020925242896258,
+    "fH2S_WH_psi": 0.7859746951015218,
+    "phiH2S_BH": 0.6957355094736241,
+    "phiH2S_WH": 0.2237115815879366,
+    "pCO2_BH_psi": 4509.192597724694,
+    "fCO2_BH_psi": 3371.684585325446,
+    "pH_cond_BH_shutin": 3.468428748874824,
+    "pH_cond_WH_shutin": 3.14054410702907,
+    "pH_cond_BH_flow": 3.584450125711753,
+    "pH_cond_WH_flow": 3.4813272705392246,
+    "CR_CS_dWM91_BH": 5.485509442681184,
+    "CR_CS_dWM95_BH": 3.3087749417266292,
+    "CR_CS_NORSOK_BH": 115.4321560826912,
+    "NORSOK_flags": "T;pCO2;pH",
+    "F17": 3.509382447855057e-05,
+    "CR_17Cr_BH": 0.16625973999148774,
+    "CR_17Cr_WH": 0.019294908950230654,
+    "CR_22Cr_BH": 0.0623474024968079,
+    "frac_below_30kPa_partial": 0.31666666666666665,
+    "frac_below_30kPa_fug": 1.0,
+    "W_res_lb_mmscf": 2250.2958253532292,
+    "cond_water_bpd": 88.77868424262051,
+    "cond_onset_flowing_ft": 1773.226890756302
+   },
+   "single_point": "22Cr-125",
+   "cost_sp": 1779650.2303917326,
+   "zoned": {
+    "cost_usd": 1671888.3688868424,
+    "zones": [
+     {
+      "grade": "22Cr-125",
+      "z_bot_ft": 11106.0,
+      "z_top_ft": 3453.126050420168,
+      "length_ft": 7652.873949579832
+     },
+     {
+      "grade": "17Cr-110",
+      "z_bot_ft": 3453.126050420168,
+      "z_top_ft": 0.0,
+      "length_ft": 3453.126050420168
+     }
+    ],
+    "n_xo": 1
+   },
+   "full_22Cr-125_ok": true,
+   "cost_full_22Cr-125": 1779650.2303917326,
+   "full_25Cr-125_ok": true,
+   "cost_full_25Cr-125": 1976309.6998189404,
+   "saving_pct": 6.055227013971731,
+   "saving_usd_well": 107761.86150489026,
+   "lead_mo": 24,
+   "tonnes": {
+    "22Cr-125": 100.6672717309341,
+    "17Cr-110": 45.42303724444589
+   },
+   "vme": [
+    {
+     "grade": "22Cr-125",
+     "depth_ft": 3453,
+     "case": "shut-in",
+     "VME_ksi": 27.870675346229305,
+     "Yd_ksi": 119.81249267911265,
+     "SF": 4.298872962018927,
+     "ok": true
+    },
+    {
+     "grade": "22Cr-125",
+     "depth_ft": 3453,
+     "case": "tubing-leak (collapse)",
+     "VME_ksi": 30.70444241978077,
+     "Yd_ksi": 119.81249267911265,
+     "SF": 3.9021224043438636,
+     "ok": true
+    },
+    {
+     "grade": "22Cr-125",
+     "depth_ft": 3453,
+     "case": "flowing, anchored packer",
+     "VME_ksi": 1.0485455135637118,
+     "Yd_ksi": 111.13206138512162,
+     "SF": 105.98687414856694,
+     "ok": true
+    },
+    {
+     "grade": "22Cr-125",
+     "depth_ft": 11106,
+     "case": "shut-in",
+     "VME_ksi": 9.010852925337272,
+     "Yd_ksi": 107.52314814814815,
+     "SF": 11.932627137416473,
+     "ok": true
+    },
+    {
+     "grade": "22Cr-125",
+     "depth_ft": 11106,
+     "case": "tubing-leak (collapse)",
+     "VME_ksi": 28.404120605321292,
+     "Yd_ksi": 107.52314814814815,
+     "SF": 3.785477101797847,
+     "ok": true
+    },
+    {
+     "grade": "22Cr-125",
+     "depth_ft": 11106,
+     "case": "flowing, anchored packer",
+     "VME_ksi": 22.176367780540154,
+     "Yd_ksi": 107.52314814814815,
+     "SF": 4.848546399131246,
+     "ok": true
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 0,
+     "case": "shut-in",
+     "VME_ksi": 35.59891940882213,
+     "Yd_ksi": 109.52469135802471,
+     "SF": 3.0766296611487114,
+     "ok": true
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 0,
+     "case": "tubing-leak (collapse)",
+     "VME_ksi": 36.14565482322666,
+     "Yd_ksi": 109.52469135802471,
+     "SF": 3.0300928809746113,
+     "ok": true
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 0,
+     "case": "flowing, anchored packer",
+     "VME_ksi": 11.202095460176047,
+     "Yd_ksi": 103.14515211992823,
+     "SF": 9.207665877032907,
+     "ok": true
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 3453,
+     "case": "shut-in",
+     "VME_ksi": 27.870675346229305,
+     "Yd_ksi": 106.95666237174609,
+     "SF": 3.8376056928314273,
+     "ok": true
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 3453,
+     "case": "tubing-leak (collapse)",
+     "VME_ksi": 30.70444241978077,
+     "Yd_ksi": 106.95666237174609,
+     "SF": 3.483426303903218,
+     "ok": true
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 3453,
+     "case": "flowing, anchored packer",
+     "VME_ksi": 1.0485455135637118,
+     "Yd_ksi": 101.86414267927137,
+     "SF": 97.14804113086493,
+     "ok": true
+    }
+   ],
+   "collapse": [
+    {
+     "grade": "22Cr-125",
+     "depth_ft": 11106,
+     "load_psi": 6454,
+     "rating_psi": 8425,
+     "regime": "plastic",
+     "SF": 1.3053811561965067
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 3453,
+     "load_psi": 3785,
+     "rating_psi": 8169,
+     "regime": "plastic",
+     "SF": 2.158134031848236
+    }
+   ],
+   "id": "F6"
+  },
+  {
+   "label": "Case A, 9-5/8in 47ppf at 200 MMscfd (18 wells)",
+   "h2s": 910,
+   "basis": "partial",
+   "ffp": false,
+   "lim17": 30,
+   "params": {
+    "centroid": true,
+    "z_ft": 9625.0,
+    "q_mmscfd": 200,
+    "tubing": "9-5/8in 47ppf",
+    "wells": 18,
+    "fwhp_psia": 1265.0,
+    "P_sibhp_psia": 5249.185992368286,
+    "T_res_F": 280.0528541226216,
+    "drawdown_psi": 2785.220606006243
+   },
+   "summary": {
+    "case": "Case A, 9-5/8in 47ppf at 200 MMscfd (18 wells)",
+    "h2s_ppm": 910,
+    "tubing": "9-5/8in 47ppf",
+    "q_mmscfd": 200,
+    "SIBHP_psia": 5249.185992368286,
+    "BHT_F": 280.0528541226216,
+    "datum_TVD_ft": 9625.0,
+    "WHSIP_psia": 3118.261774328804,
+    "FBHP_psia": 2463.9653863620424,
+    "FWHP_psia": 1265.4943802907144,
+    "FWHT_F": 192.97491357443252,
+    "v_top_ms": 20.930983975788678,
+    "rho_top_flow": 124.82086240212875,
+    "rho_bh": 429.61664281145374,
+    "rho_wh_si": 591.6517411400488,
+    "pH2S_BH_psi": 4.796376432664739,
+    "pH2S_WH_psi": 2.849271736039614,
+    "fH2S_BH_psi": 2.7506334639963574,
+    "fH2S_WH_psi": 0.713067123706981,
+    "phiH2S_BH": 0.5734815652215559,
+    "phiH2S_WH": 0.2502629407674955,
+    "pCO2_BH_psi": 3742.2277661450157,
+    "fCO2_BH_psi": 2381.9275554348296,
+    "pH_cond_BH_shutin": 3.323214503576053,
+    "pH_cond_WH_shutin": 3.1450789287884398,
+    "pH_cond_BH_flow": 3.403399838414103,
+    "pH_cond_WH_flow": 3.3243420924407365,
+    "CR_CS_dWM91_BH": 8.258060761548718,
+    "CR_CS_dWM95_BH": 10.318325517644022,
+    "CR_CS_NORSOK_BH": 146.1978188760155,
+    "NORSOK_flags": "pCO2;pH",
+    "F17": 3.509382447855057e-05,
+    "CR_17Cr_BH": 0.04661897101536074,
+    "CR_17Cr_WH": 0.005817017747592097,
+    "CR_22Cr_BH": 0.017482114130760274,
+    "frac_below_30kPa_partial": 0.7333333333333333,
+    "frac_below_30kPa_fug": 1.0,
+    "W_res_lb_mmscf": 780.7071257997068,
+    "cond_water_bpd": 179.3624912766324,
+    "cond_onset_flowing_ft": 3963.235294117647
+   },
+   "single_point": "Ni 4c (Alloy 028/825, SM2535)",
+   "cost_sp": 4680287.007055747,
+   "zoned": {
+    "cost_usd": 2557437.419299589,
+    "zones": [
+     {
+      "grade": "Ni 4c (Alloy 028/825, SM2535)",
+      "z_bot_ft": 9625.0,
+      "z_top_ft": 7036.764705882353,
+      "length_ft": 2588.2352941176473
+     },
+     {
+      "grade": "17Cr-110",
+      "z_bot_ft": 7036.764705882353,
+      "z_top_ft": 0.0,
+      "length_ft": 7036.764705882353
+     }
+    ],
+    "n_xo": 1
+   },
+   "full_22Cr-125_ok": false,
+   "cost_full_22Cr-125": 2499640.681872676,
+   "full_25Cr-125_ok": false,
+   "cost_full_25Cr-125": 2775862.3808677304,
+   "saving_pct": 45.35725233422363,
+   "saving_usd_well": 2122849.5877561583,
+   "lead_mo": 24,
+   "tonnes": {
+    "Ni 4c (Alloy 028/825, SM2535)": 55.17817771529412,
+    "17Cr-110": 150.0156706634559
+   },
+   "vme": [
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "depth_ft": 7037,
+     "case": "shut-in",
+     "VME_ksi": 14.28651029398371,
+     "Yd_ksi": 120.24536672393491,
+     "SF": 8.416706686906755,
+     "ok": true
+    },
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "depth_ft": 7037,
+     "case": "tubing-leak (collapse)",
+     "VME_ksi": 26.233379365132798,
+     "Yd_ksi": 120.24536672393491,
+     "SF": 4.583678109109912,
+     "ok": true
+    },
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "depth_ft": 7037,
+     "case": "flowing, anchored packer",
+     "VME_ksi": 10.953488088487472,
+     "Yd_ksi": 119.07829010530881,
+     "SF": 10.87126668174904,
+     "ok": true
+    },
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "depth_ft": 9625,
+     "case": "shut-in",
+     "VME_ksi": 7.06496632985987,
+     "Yd_ksi": 118.45515882337588,
+     "SF": 16.766556738243562,
+     "ok": true
+    },
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "depth_ft": 9625,
+     "case": "tubing-leak (collapse)",
+     "VME_ksi": 28.391383349732365,
+     "Yd_ksi": 118.45515882337588,
+     "SF": 4.1722221620628615,
+     "ok": true
+    },
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "depth_ft": 9625,
+     "case": "flowing, anchored packer",
+     "VME_ksi": 18.914447303242266,
+     "Yd_ksi": 118.45515882337588,
+     "SF": 6.262681479625927,
+     "ok": true
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 0,
+     "case": "shut-in",
+     "VME_ksi": 32.44735231572146,
+     "Yd_ksi": 109.52469135802471,
+     "SF": 3.3754585055914585,
+     "ok": true
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 0,
+     "case": "tubing-leak (collapse)",
+     "VME_ksi": 31.362239784439772,
+     "Yd_ksi": 109.52469135802471,
+     "SF": 3.4922471134336797,
+     "ok": true
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 0,
+     "case": "flowing, anchored packer",
+     "VME_ksi": 14.65119142998066,
+     "Yd_ksi": 105.75702453913965,
+     "SF": 7.218322485550874,
+     "ok": true
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 7037,
+     "case": "shut-in",
+     "VME_ksi": 14.28651029398371,
+     "Yd_ksi": 104.76990339632839,
+     "SF": 7.333484611735361,
+     "ok": true
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 7037,
+     "case": "tubing-leak (collapse)",
+     "VME_ksi": 26.233379365132798,
+     "Yd_ksi": 104.76990339632839,
+     "SF": 3.9937631342906488,
+     "ok": true
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 7037,
+     "case": "flowing, anchored packer",
+     "VME_ksi": 10.953488088487472,
+     "Yd_ksi": 103.48611911583967,
+     "SF": 9.44777757366692,
+     "ok": true
+    }
+   ],
+   "collapse": [
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "depth_ft": 9625,
+     "load_psi": 5154,
+     "rating_psi": 5496,
+     "regime": "transition",
+     "SF": 1.066207465336355
+    },
+    {
+     "grade": "17Cr-110",
+     "depth_ft": 7037,
+     "load_psi": 4279,
+     "rating_psi": 5224,
+     "regime": "plastic",
+     "SF": 1.2209913299489352
+    }
+   ],
+   "id": "F7"
+  }
+ ],
+ "f3_17cr_price_range": [
+  {
+   "id": "F3",
+   "idx17": 0.6,
+   "cost_usd": 1166296.731091847,
+   "vs22_pct": 24.380929601215364,
+   "vs22_usd_field": 16545529.152587118,
+   "wells": 44,
+   "vs25_pct": 31.905664345251715
+  },
+  {
+   "id": "F3",
+   "idx17": 0.67,
+   "cost_usd": 1245227.8129487275,
+   "vs22_pct": 19.263282542391835,
+   "vs22_usd_field": 13072561.550884373,
+   "wells": 44,
+   "vs25_pct": 27.297266295020396
+  },
+  {
+   "id": "F3",
+   "idx17": 0.7,
+   "cost_usd": 1279055.419458819,
+   "vs22_pct": 17.070005231467476,
+   "vs22_usd_field": 11584146.864440344,
+   "wells": 44,
+   "vs25_pct": 25.322238559206976
+  },
+  {
+   "id": "F6",
+   "idx17": 0.6,
+   "cost_usd": 1633315.5798892316,
+   "vs22_pct": 8.22266353261395,
+   "vs22_usd_field": 6438724.622110046,
+   "wells": 44,
+   "vs25_pct": 17.355281915639654
+  },
+  {
+   "id": "F6",
+   "idx17": 0.67,
+   "cost_usd": 1672049.1437271694,
+   "vs22_pct": 6.046192944378648,
+   "vs22_usd_field": 4734447.813240784,
+   "wells": 44,
+   "vs25_pct": 15.395388491978046
+  },
+  {
+   "id": "F6",
+   "idx17": 0.7,
+   "cost_usd": 1688649.2425148569,
+   "vs22_pct": 5.113419835134958,
+   "vs22_usd_field": 4004043.466582535,
+   "wells": 44,
+   "vs25_pct": 14.55543416755165
+  }
+ ],
+ "zoning_map": [
+  {
+   "basis": "partial",
+   "h2s_ppm": 300,
+   "single_point": "25Cr-125",
+   "zones": "17Cr-110 9,625-0 ft",
+   "saving_pct": 39.7,
+   "saving_usd_well": 679852,
+   "zones_raw": [
+    {
+     "grade": "17Cr-110",
+     "z_bot_ft": 9625.0,
+     "z_top_ft": 0.0,
+     "length_ft": 9625.0
+    }
+   ]
+  },
+  {
+   "basis": "partial",
+   "h2s_ppm": 400,
+   "single_point": "25Cr-125",
+   "zones": "17Cr-110 9,625-0 ft",
+   "saving_pct": 39.7,
+   "saving_usd_well": 679852,
+   "zones_raw": [
+    {
+     "grade": "17Cr-110",
+     "z_bot_ft": 9625.0,
+     "z_top_ft": 0.0,
+     "length_ft": 9625.0
+    }
+   ]
+  },
+  {
+   "basis": "partial",
+   "h2s_ppm": 500,
+   "single_point": "25Cr-125",
+   "zones": "17Cr-110 9,625-0 ft",
+   "saving_pct": 39.7,
+   "saving_usd_well": 679852,
+   "zones_raw": [
+    {
+     "grade": "17Cr-110",
+     "z_bot_ft": 9625.0,
+     "z_top_ft": 0.0,
+     "length_ft": 9625.0
+    }
+   ]
+  },
+  {
+   "basis": "partial",
+   "h2s_ppm": 600,
+   "single_point": "Ni 4c (Alloy 028/825, SM2535)",
+   "zones": "17Cr-110 9,625-0 ft",
+   "saving_pct": 64.2,
+   "saving_usd_well": 1854923,
+   "zones_raw": [
+    {
+     "grade": "17Cr-110",
+     "z_bot_ft": 9625.0,
+     "z_top_ft": 0.0,
+     "length_ft": 9625.0
+    }
+   ]
+  },
+  {
+   "basis": "partial",
+   "h2s_ppm": 700,
+   "single_point": "Ni 4c (Alloy 028/825, SM2535)",
+   "zones": "17Cr-110 9,625-0 ft",
+   "saving_pct": 64.2,
+   "saving_usd_well": 1854923,
+   "zones_raw": [
+    {
+     "grade": "17Cr-110",
+     "z_bot_ft": 9625.0,
+     "z_top_ft": 0.0,
+     "length_ft": 9625.0
+    }
+   ]
+  },
+  {
+   "basis": "partial",
+   "h2s_ppm": 800,
+   "single_point": "Ni 4c (Alloy 028/825, SM2535)",
+   "zones": "17Cr-110 9,625-0 ft",
+   "saving_pct": 64.2,
+   "saving_usd_well": 1854923,
+   "zones_raw": [
+    {
+     "grade": "17Cr-110",
+     "z_bot_ft": 9625.0,
+     "z_top_ft": 0.0,
+     "length_ft": 9625.0
+    }
+   ]
+  },
+  {
+   "basis": "partial",
+   "h2s_ppm": 910,
+   "single_point": "Ni 4c (Alloy 028/825, SM2535)",
+   "zones": "Ni 4c 9,625-7,029 ft / 17Cr-110 7,029-0 ft",
+   "saving_pct": 44.3,
+   "saving_usd_well": 1279719,
+   "zones_raw": [
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "z_bot_ft": 9625.0,
+     "z_top_ft": 7029.4943820224735,
+     "length_ft": 2595.5056179775274
+    },
+    {
+     "grade": "17Cr-110",
+     "z_bot_ft": 7029.4943820224735,
+     "z_top_ft": 0.0,
+     "length_ft": 7029.4943820224735
+    }
+   ]
+  },
+  {
+   "basis": "partial",
+   "h2s_ppm": 1000,
+   "single_point": "Ni 4c (Alloy 028/825, SM2535)",
+   "zones": "Ni 4c 9,625-4,975 ft / 17Cr-110 4,975-0 ft",
+   "saving_pct": 30.6,
+   "saving_usd_well": 883724,
+   "zones_raw": [
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "z_bot_ft": 9625.0,
+     "z_top_ft": 4974.7191011235955,
+     "length_ft": 4650.2808988764045
+    },
+    {
+     "grade": "17Cr-110",
+     "z_bot_ft": 4974.7191011235955,
+     "z_top_ft": 0.0,
+     "length_ft": 4974.7191011235955
+    }
+   ]
+  },
+  {
+   "basis": "partial",
+   "h2s_ppm": 1200,
+   "single_point": "Ni 4c (Alloy 028/825, SM2535)",
+   "zones": "Ni 4c 9,625-1,838 ft / 17Cr-110 1,838-0 ft",
+   "saving_pct": 9.7,
+   "saving_usd_well": 279311,
+   "zones_raw": [
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "z_bot_ft": 9625.0,
+     "z_top_ft": 1838.4831460674168,
+     "length_ft": 7786.516853932583
+    },
+    {
+     "grade": "17Cr-110",
+     "z_bot_ft": 1838.4831460674168,
+     "z_top_ft": 0.0,
+     "length_ft": 1838.4831460674168
+    }
+   ]
+  },
+  {
+   "basis": "partial",
+   "h2s_ppm": 1500,
+   "single_point": "Ni 4c (Alloy 028/825, SM2535)",
+   "zones": "Ni 4c 9,625-0 ft",
+   "saving_pct": 0.0,
+   "saving_usd_well": 0,
+   "zones_raw": [
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "z_bot_ft": 9625.0,
+     "z_top_ft": 0.0,
+     "length_ft": 9625.0
+    }
+   ]
+  },
+  {
+   "basis": "partial",
+   "h2s_ppm": 2000,
+   "single_point": "Ni 4c (Alloy 028/825, SM2535)",
+   "zones": "Ni 4c 9,625-0 ft",
+   "saving_pct": 0.0,
+   "saving_usd_well": 0,
+   "zones_raw": [
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "z_bot_ft": 9625.0,
+     "z_top_ft": 0.0,
+     "length_ft": 9625.0
+    }
+   ]
+  },
+  {
+   "basis": "partial",
+   "h2s_ppm": 3000,
+   "single_point": "Ni 4c (Alloy 028/825, SM2535)",
+   "zones": "Ni 4c 9,625-0 ft",
+   "saving_pct": 0.0,
+   "saving_usd_well": 0,
+   "zones_raw": [
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "z_bot_ft": 9625.0,
+     "z_top_ft": 0.0,
+     "length_ft": 9625.0
+    }
+   ]
+  },
+  {
+   "basis": "partial",
+   "h2s_ppm": 4000,
+   "single_point": "Ni 4c (Alloy 028/825, SM2535)",
+   "zones": "Ni 4c 9,625-0 ft",
+   "saving_pct": 0.0,
+   "saving_usd_well": 0,
+   "zones_raw": [
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "z_bot_ft": 9625.0,
+     "z_top_ft": 0.0,
+     "length_ft": 9625.0
+    }
+   ]
+  },
+  {
+   "basis": "partial",
+   "h2s_ppm": 5000,
+   "single_point": "Ni 4c (Alloy 028/825, SM2535)",
+   "zones": "Ni 4c 9,625-0 ft",
+   "saving_pct": 0.0,
+   "saving_usd_well": 0,
+   "zones_raw": [
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "z_bot_ft": 9625.0,
+     "z_top_ft": 0.0,
+     "length_ft": 9625.0
+    }
+   ]
+  },
+  {
+   "basis": "partial",
+   "h2s_ppm": 5500,
+   "single_point": "Ni 4c (Alloy 028/825, SM2535)",
+   "zones": "Ni 4c 9,625-0 ft",
+   "saving_pct": 0.0,
+   "saving_usd_well": 0,
+   "zones_raw": [
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "z_bot_ft": 9625.0,
+     "z_top_ft": 0.0,
+     "length_ft": 9625.0
+    }
+   ]
+  },
+  {
+   "basis": "partial",
+   "h2s_ppm": 6000,
+   "single_point": "Ni 4c (Alloy 028/825, SM2535)",
+   "zones": "Ni 4c 9,625-0 ft",
+   "saving_pct": 0.0,
+   "saving_usd_well": 0,
+   "zones_raw": [
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "z_bot_ft": 9625.0,
+     "z_top_ft": 0.0,
+     "length_ft": 9625.0
+    }
+   ]
+  },
+  {
+   "basis": "partial",
+   "h2s_ppm": 7000,
+   "single_point": "Ni 4c (Alloy 028/825, SM2535)",
+   "zones": "Ni 4c 9,625-0 ft",
+   "saving_pct": 0.0,
+   "saving_usd_well": 0,
+   "zones_raw": [
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "z_bot_ft": 9625.0,
+     "z_top_ft": 0.0,
+     "length_ft": 9625.0
+    }
+   ]
+  },
+  {
+   "basis": "fugacity",
+   "h2s_ppm": 300,
+   "single_point": "22Cr-125",
+   "zones": "17Cr-110 9,625-0 ft",
+   "saving_pct": 33.0,
+   "saving_usd_well": 509418,
+   "zones_raw": [
+    {
+     "grade": "17Cr-110",
+     "z_bot_ft": 9625.0,
+     "z_top_ft": 0.0,
+     "length_ft": 9625.0
+    }
+   ]
+  },
+  {
+   "basis": "fugacity",
+   "h2s_ppm": 400,
+   "single_point": "22Cr-125",
+   "zones": "17Cr-110 9,625-0 ft",
+   "saving_pct": 33.0,
+   "saving_usd_well": 509418,
+   "zones_raw": [
+    {
+     "grade": "17Cr-110",
+     "z_bot_ft": 9625.0,
+     "z_top_ft": 0.0,
+     "length_ft": 9625.0
+    }
+   ]
+  },
+  {
+   "basis": "fugacity",
+   "h2s_ppm": 500,
+   "single_point": "25Cr-125",
+   "zones": "17Cr-110 9,625-0 ft",
+   "saving_pct": 39.7,
+   "saving_usd_well": 679852,
+   "zones_raw": [
+    {
+     "grade": "17Cr-110",
+     "z_bot_ft": 9625.0,
+     "z_top_ft": 0.0,
+     "length_ft": 9625.0
+    }
+   ]
+  },
+  {
+   "basis": "fugacity",
+   "h2s_ppm": 600,
+   "single_point": "25Cr-125",
+   "zones": "17Cr-110 9,625-0 ft",
+   "saving_pct": 39.7,
+   "saving_usd_well": 679852,
+   "zones_raw": [
+    {
+     "grade": "17Cr-110",
+     "z_bot_ft": 9625.0,
+     "z_top_ft": 0.0,
+     "length_ft": 9625.0
+    }
+   ]
+  },
+  {
+   "basis": "fugacity",
+   "h2s_ppm": 700,
+   "single_point": "25Cr-125",
+   "zones": "17Cr-110 9,625-0 ft",
+   "saving_pct": 39.7,
+   "saving_usd_well": 679852,
+   "zones_raw": [
+    {
+     "grade": "17Cr-110",
+     "z_bot_ft": 9625.0,
+     "z_top_ft": 0.0,
+     "length_ft": 9625.0
+    }
+   ]
+  },
+  {
+   "basis": "fugacity",
+   "h2s_ppm": 800,
+   "single_point": "25Cr-125",
+   "zones": "17Cr-110 9,625-0 ft",
+   "saving_pct": 39.7,
+   "saving_usd_well": 679852,
+   "zones_raw": [
+    {
+     "grade": "17Cr-110",
+     "z_bot_ft": 9625.0,
+     "z_top_ft": 0.0,
+     "length_ft": 9625.0
+    }
+   ]
+  },
+  {
+   "basis": "fugacity",
+   "h2s_ppm": 910,
+   "single_point": "25Cr-125",
+   "zones": "17Cr-110 9,625-0 ft",
+   "saving_pct": 39.7,
+   "saving_usd_well": 679852,
+   "zones_raw": [
+    {
+     "grade": "17Cr-110",
+     "z_bot_ft": 9625.0,
+     "z_top_ft": 0.0,
+     "length_ft": 9625.0
+    }
+   ]
+  },
+  {
+   "basis": "fugacity",
+   "h2s_ppm": 1000,
+   "single_point": "Ni 4c (Alloy 028/825, SM2535)",
+   "zones": "17Cr-110 9,625-0 ft",
+   "saving_pct": 64.2,
+   "saving_usd_well": 1854923,
+   "zones_raw": [
+    {
+     "grade": "17Cr-110",
+     "z_bot_ft": 9625.0,
+     "z_top_ft": 0.0,
+     "length_ft": 9625.0
+    }
+   ]
+  },
+  {
+   "basis": "fugacity",
+   "h2s_ppm": 1200,
+   "single_point": "Ni 4c (Alloy 028/825, SM2535)",
+   "zones": "17Cr-110 9,625-0 ft",
+   "saving_pct": 64.2,
+   "saving_usd_well": 1854923,
+   "zones_raw": [
+    {
+     "grade": "17Cr-110",
+     "z_bot_ft": 9625.0,
+     "z_top_ft": 0.0,
+     "length_ft": 9625.0
+    }
+   ]
+  },
+  {
+   "basis": "fugacity",
+   "h2s_ppm": 1500,
+   "single_point": "Ni 4c (Alloy 028/825, SM2535)",
+   "zones": "Ni 4c 9,625-9,192 ft / 17Cr-110 9,192-0 ft",
+   "saving_pct": 58.7,
+   "saving_usd_well": 1696555,
+   "zones_raw": [
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "z_bot_ft": 9625.0,
+     "z_top_ft": 9192.41573033708,
+     "length_ft": 432.584269662921
+    },
+    {
+     "grade": "17Cr-110",
+     "z_bot_ft": 9192.41573033708,
+     "z_top_ft": 0.0,
+     "length_ft": 9192.41573033708
+    }
+   ]
+  },
+  {
+   "basis": "fugacity",
+   "h2s_ppm": 2000,
+   "single_point": "Ni 4c (Alloy 028/825, SM2535)",
+   "zones": "Ni 4c 9,625-6,597 ft / 17Cr-110 6,597-0 ft",
+   "saving_pct": 41.4,
+   "saving_usd_well": 1196352,
+   "zones_raw": [
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "z_bot_ft": 9625.0,
+     "z_top_ft": 6596.91011235955,
+     "length_ft": 3028.08988764045
+    },
+    {
+     "grade": "17Cr-110",
+     "z_bot_ft": 6596.91011235955,
+     "z_top_ft": 0.0,
+     "length_ft": 6596.91011235955
+    }
+   ]
+  },
+  {
+   "basis": "fugacity",
+   "h2s_ppm": 3000,
+   "single_point": "Ni 4c (Alloy 028/825, SM2535)",
+   "zones": "Ni 4c 9,625-3,785 ft / 17Cr-110 3,785-0 ft",
+   "saving_pct": 22.7,
+   "saving_usd_well": 654464,
+   "zones_raw": [
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "z_bot_ft": 9625.0,
+     "z_top_ft": 3785.112359550562,
+     "length_ft": 5839.887640449439
+    },
+    {
+     "grade": "17Cr-110",
+     "z_bot_ft": 3785.112359550562,
+     "z_top_ft": 0.0,
+     "length_ft": 3785.112359550562
+    }
+   ]
+  },
+  {
+   "basis": "fugacity",
+   "h2s_ppm": 4000,
+   "single_point": "Ni 4c (Alloy 028/825, SM2535)",
+   "zones": "Ni 4c 9,625-1,730 ft / 17Cr-110 1,730-0 ft",
+   "saving_pct": 9.0,
+   "saving_usd_well": 258469,
+   "zones_raw": [
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "z_bot_ft": 9625.0,
+     "z_top_ft": 1730.3370786516855,
+     "length_ft": 7894.662921348315
+    },
+    {
+     "grade": "17Cr-110",
+     "z_bot_ft": 1730.3370786516855,
+     "z_top_ft": 0.0,
+     "length_ft": 1730.3370786516855
+    }
+   ]
+  },
+  {
+   "basis": "fugacity",
+   "h2s_ppm": 5000,
+   "single_point": "Ni 4c (Alloy 028/825, SM2535)",
+   "zones": "Ni 4c 9,625-0 ft",
+   "saving_pct": 0.0,
+   "saving_usd_well": 0,
+   "zones_raw": [
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "z_bot_ft": 9625.0,
+     "z_top_ft": 0.0,
+     "length_ft": 9625.0
+    }
+   ]
+  },
+  {
+   "basis": "fugacity",
+   "h2s_ppm": 5500,
+   "single_point": "Ni 4c (Alloy 028/825, SM2535)",
+   "zones": "Ni 4c 9,625-0 ft",
+   "saving_pct": 0.0,
+   "saving_usd_well": 0,
+   "zones_raw": [
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "z_bot_ft": 9625.0,
+     "z_top_ft": 0.0,
+     "length_ft": 9625.0
+    }
+   ]
+  },
+  {
+   "basis": "fugacity",
+   "h2s_ppm": 6000,
+   "single_point": "Ni 4c (Alloy 028/825, SM2535)",
+   "zones": "Ni 4c 9,625-0 ft",
+   "saving_pct": 0.0,
+   "saving_usd_well": 0,
+   "zones_raw": [
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "z_bot_ft": 9625.0,
+     "z_top_ft": 0.0,
+     "length_ft": 9625.0
+    }
+   ]
+  },
+  {
+   "basis": "fugacity",
+   "h2s_ppm": 7000,
+   "single_point": "Ni 4c (Alloy 028/825, SM2535)",
+   "zones": "Ni 4c 9,625-0 ft",
+   "saving_pct": 0.0,
+   "saving_usd_well": 0,
+   "zones_raw": [
+    {
+     "grade": "Ni 4c (Alloy 028/825, SM2535)",
+     "z_bot_ft": 9625.0,
+     "z_top_ft": 0.0,
+     "length_ft": 9625.0
+    }
+   ]
+  }
+ ],
+ "breakeven": [
+  {
+   "lim17_kPa": 10,
+   "len17_ft": 0,
+   "saving_pct": 0.0,
+   "zones": "Ni 4c 9,625-0 ft"
+  },
+  {
+   "lim17_kPa": 15,
+   "len17_ft": 0,
+   "saving_pct": 0.0,
+   "zones": "Ni 4c 9,625-0 ft"
+  },
+  {
+   "lim17_kPa": 20,
+   "len17_ft": 0,
+   "saving_pct": 0.0,
+   "zones": "Ni 4c 9,625-0 ft"
+  },
+  {
+   "lim17_kPa": 22,
+   "len17_ft": 1406,
+   "saving_pct": 6.8,
+   "zones": "Ni 4c 9,625-1,406 ft / 17Cr-110 1,406-0 ft"
+  },
+  {
+   "lim17_kPa": 25,
+   "len17_ft": 3353,
+   "saving_pct": 19.8,
+   "zones": "Ni 4c 9,625-3,353 ft / 17Cr-110 3,353-0 ft"
+  },
+  {
+   "lim17_kPa": 27.5,
+   "len17_ft": 5083,
+   "saving_pct": 31.3,
+   "zones": "Ni 4c 9,625-5,083 ft / 17Cr-110 5,083-0 ft"
+  },
+  {
+   "lim17_kPa": 30,
+   "len17_ft": 7029,
+   "saving_pct": 44.3,
+   "zones": "Ni 4c 9,625-7,029 ft / 17Cr-110 7,029-0 ft"
+  },
+  {
+   "lim17_kPa": 35,
+   "len17_ft": 9625,
+   "saving_pct": 64.2,
+   "zones": "17Cr-110 9,625-0 ft"
+  },
+  {
+   "lim17_kPa": 40,
+   "len17_ft": 9625,
+   "saving_pct": 64.2,
+   "zones": "17Cr-110 9,625-0 ft"
+  },
+  {
+   "lim17_kPa": 50,
+   "len17_ft": 9625,
+   "saving_pct": 64.2,
+   "zones": "17Cr-110 9,625-0 ft"
+  },
+  {
+   "lim17_kPa": 60,
+   "len17_ft": 9625,
+   "saving_pct": 64.2,
+   "zones": "17Cr-110 9,625-0 ft"
+  }
+ ],
+ "mc": {
+  "p10": 38.47506851329179,
+  "p50": 44.55286792557915,
+  "p90": 49.603722842763105,
+  "usd_p10": 961153.8449084093,
+  "usd_p50": 1273582.339574586,
+  "usd_p90": 1631376.2954253978,
+  "distinct_strings": [
+   "Ni 4c 9,625-7,037 ft / 17Cr-110 7,037-0 ft"
+  ]
+ },
+ "P22": 12.18185,
+ "prices": {
+  "13Cr-80": 4.6556,
+  "S13Cr-110": 7.0748999999999995,
+  "17Cr-110": 8.1583,
+  "22Cr-125": 12.18185,
+  "25Cr-125": 13.528,
+  "Ni 4c (Alloy 028/825, SM2535)": 22.8091,
+  "Ni 4d (G3/2550, SM2550)": 27.614200000000004,
+  "Ni 4e (C-276)": 38.638450000000006
+ },
+ "metal": {
+  "Ni": 15.85,
+  "Mo": 83.2,
+  "Cr": 2.5,
+  "W": 50.0,
+  "Cu": 12.0,
+  "Fe": 0.38
+ },
+ "conv": {
+  "martensitic": 4.0,
+  "duplex": 8.0,
+  "nickel": 14.0
+ }
+}

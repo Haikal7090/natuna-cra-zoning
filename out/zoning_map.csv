@@ -1,0 +1,35 @@
+basis,H2S_ppm,single_point,zoned_string,saving_pct,saving_usd_per_well
+partial,300,25Cr-125,"17Cr-110 9,625-0 ft",39.7,679852
+partial,400,25Cr-125,"17Cr-110 9,625-0 ft",39.7,679852
+partial,500,25Cr-125,"17Cr-110 9,625-0 ft",39.7,679852
+partial,600,"Ni 4c (Alloy 028/825, SM2535)","17Cr-110 9,625-0 ft",64.2,1854923
+partial,700,"Ni 4c (Alloy 028/825, SM2535)","17Cr-110 9,625-0 ft",64.2,1854923
+partial,800,"Ni 4c (Alloy 028/825, SM2535)","17Cr-110 9,625-0 ft",64.2,1854923
+partial,910,"Ni 4c (Alloy 028/825, SM2535)","Ni 4c 9,625-7,029 ft / 17Cr-110 7,029-0 ft",44.3,1279719
+partial,1000,"Ni 4c (Alloy 028/825, SM2535)","Ni 4c 9,625-4,975 ft / 17Cr-110 4,975-0 ft",30.6,883724
+partial,1200,"Ni 4c (Alloy 028/825, SM2535)","Ni 4c 9,625-1,838 ft / 17Cr-110 1,838-0 ft",9.7,279311
+partial,1500,"Ni 4c (Alloy 028/825, SM2535)","Ni 4c 9,625-0 ft",0.0,0
+partial,2000,"Ni 4c (Alloy 028/825, SM2535)","Ni 4c 9,625-0 ft",0.0,0
+partial,3000,"Ni 4c (Alloy 028/825, SM2535)","Ni 4c 9,625-0 ft",0.0,0
+partial,4000,"Ni 4c (Alloy 028/825, SM2535)","Ni 4c 9,625-0 ft",0.0,0
+partial,5000,"Ni 4c (Alloy 028/825, SM2535)","Ni 4c 9,625-0 ft",0.0,0
+partial,5500,"Ni 4c (Alloy 028/825, SM2535)","Ni 4c 9,625-0 ft",0.0,0
+partial,6000,"Ni 4c (Alloy 028/825, SM2535)","Ni 4c 9,625-0 ft",0.0,0
+partial,7000,"Ni 4c (Alloy 028/825, SM2535)","Ni 4c 9,625-0 ft",0.0,0
+fugacity,300,22Cr-125,"17Cr-110 9,625-0 ft",33.0,509418
+fugacity,400,22Cr-125,"17Cr-110 9,625-0 ft",33.0,509418
+fugacity,500,25Cr-125,"17Cr-110 9,625-0 ft",39.7,679852
+fugacity,600,25Cr-125,"17Cr-110 9,625-0 ft",39.7,679852
+fugacity,700,25Cr-125,"17Cr-110 9,625-0 ft",39.7,679852
+fugacity,800,25Cr-125,"17Cr-110 9,625-0 ft",39.7,679852
+fugacity,910,25Cr-125,"17Cr-110 9,625-0 ft",39.7,679852
+fugacity,1000,"Ni 4c (Alloy 028/825, SM2535)","17Cr-110 9,625-0 ft",64.2,1854923
+fugacity,1200,"Ni 4c (Alloy 028/825, SM2535)","17Cr-110 9,625-0 ft",64.2,1854923
+fugacity,1500,"Ni 4c (Alloy 028/825, SM2535)","Ni 4c 9,625-9,192 ft / 17Cr-110 9,192-0 ft",58.7,1696555
+fugacity,2000,"Ni 4c (Alloy 028/825, SM2535)","Ni 4c 9,625-6,597 ft / 17Cr-110 6,597-0 ft",41.4,1196352
+fugacity,3000,"Ni 4c (Alloy 028/825, SM2535)","Ni 4c 9,625-3,785 ft / 17Cr-110 3,785-0 ft",22.7,654464
+fugacity,4000,"Ni 4c (Alloy 028/825, SM2535)","Ni 4c 9,625-1,730 ft / 17Cr-110 1,730-0 ft",9.0,258469
+fugacity,5000,"Ni 4c (Alloy 028/825, SM2535)","Ni 4c 9,625-0 ft",0.0,0
+fugacity,5500,"Ni 4c (Alloy 028/825, SM2535)","Ni 4c 9,625-0 ft",0.0,0
+fugacity,6000,"Ni 4c (Alloy 028/825, SM2535)","Ni 4c 9,625-0 ft",0.0,0
+fugacity,7000,"Ni 4c (Alloy 028/825, SM2535)","Ni 4c 9,625-0 ft",0.0,0
